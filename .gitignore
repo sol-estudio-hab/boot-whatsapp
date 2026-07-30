@@ -1,0 +1,27 @@
+node_modules/
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+
+# Estado de conversaciones en disco (datos en runtime)
+data/estado.json
+data/estado.json.tmp
+
+# Angular admin panel (build output y caché)
+admin-panel/dist/
+admin-panel/.angular/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Config local del agente/IDE
+.claude/
